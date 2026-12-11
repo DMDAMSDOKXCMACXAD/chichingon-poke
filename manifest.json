@@ -1,6 +1,6 @@
 {
-  "packVersion": "1.8.0",
-  "updatedAt": "2026-12-11T07:54:23Z",
+  "packVersion": "1.8.1",
+  "updatedAt": "2026-12-11T07:58:31Z",
   "profileName": "Cobblemon_1.8.4",
   "mcVersion": "1.21.1",
   "fabricLoader": "0.20.1",
@@ -8,7 +8,7 @@
   "serverIp": "tissues-turismo.tun.ply.gg",
   "cleanUnusedMods": true,
   "news": [
-    "• [v1.8.0] ใหม่! ชุดมังกร 3D 6 ปีก + หางมังกรส่ายได้ + ดาบใหญ่ 3D ครบ 3 เซ็ต!",
+    "• [v1.8.1] ใหม่! ชุดมังกร 3D 6 ปีก + หางมังกรส่ายได้ + ดาบใหญ่ 3D ครบ 3 เซ็ต!",
     "• เขามังกร + เกราะไหล่ + ครีบข้อเท้า + วงเวทมังกรใต้เท้าหมุนวน!",
     "• โปเกม่อนครบ 1,025 ตัว • /gts • /hunt • /balance • /rtp"
   ],
@@ -86,10 +86,22 @@
       "size": 64439
     },
     {
+      "filename": "cobblemon_wonder_trade-fabric-1.2.2.jar",
+      "url": "https://cdn.modrinth.com/data/bfndVmco/versions/AnsIGsWP/cobblemon_wonder_trade-fabric-1.2.2.jar",
+      "sha1": "d47888bcc0411b3ef6ac6d0039166edcc74624a4",
+      "size": 2363199
+    },
+    {
       "filename": "cobblenav-fabric-2.4.4.jar",
       "url": "https://cdn.modrinth.com/data/bI8Nt3uA/versions/iETQy9nS/cobblenav-fabric-2.4.4.jar",
       "sha1": "9755a6bb38a086abefe431aad68e8f6deaef2caf",
       "size": 1186301
+    },
+    {
+      "filename": "counter-fabric-1.8.4-1.9.5.jar",
+      "url": "https://cdn.modrinth.com/data/rj8uLYP4/versions/nKXRHvUu/counter-fabric-1.8.4-1.9.5.jar",
+      "sha1": "5905ec15bdd7dd918ac83dc4ef0e11a504218daa",
+      "size": 167321
     },
     {
       "filename": "fabric-api-0.116.19+1.21.1.jar",
@@ -162,6 +174,12 @@
       "url": "https://cdn.modrinth.com/data/AANobbMI/versions/P6SEPTir/sodium-fabric-0.8.15%2Bmc1.21.1.jar",
       "sha1": "b3010f80fdc0d2b152bdf8185a614b55a910a455",
       "size": 1578370
+    },
+    {
+      "filename": "timcore-fabric-1.8.4-1.38.0.jar",
+      "url": "https://cdn.modrinth.com/data/lVP9aUaY/versions/zeMnK5yC/timcore-fabric-1.8.4-1.38.0.jar",
+      "sha1": "2355def0d775baa7094d9ad421ce5a197d5369a0",
+      "size": 345296
     },
     {
       "filename": "travelersbackpack-fabric-1.21.1-10.1.40.jar",
