@@ -1,0 +1,187 @@
+{
+  "packVersion": "1.7.0",
+  "updatedAt": "2026-12-11T07:14:02Z",
+  "profileName": "Cobblemon_1.8.4",
+  "mcVersion": "1.21.1",
+  "fabricLoader": "0.20.1",
+  "serverName": "Cobblemon 1.8.4 Server",
+  "serverIp": "tissues-turismo.tun.ply.gg",
+  "cleanUnusedMods": true,
+  "news": [
+    "• [v1.7.0] ใหม่! ชุดมังกร 3D 6 ปีก + หางมังกรส่ายได้ + ดาบใหญ่ 3D ครบ 3 เซ็ต!",
+    "• เขามังกร + เกราะไหล่ + ครีบข้อเท้า + วงเวทมังกรใต้เท้าหมุนวน!",
+    "• โปเกม่อนครบ 1,025 ตัว • /gts • /hunt • /balance • /rtp"
+  ],
+  "mods": [
+    {
+      "filename": "Cobblemon-fabric-1.8.4+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/MdwFAVRL/versions/PdOzYHKU/Cobblemon-fabric-1.8.4%2B1.21.1.jar",
+      "sha1": "587973321ae6d0762b38a2e19632f5cfdce7c2df",
+      "size": 139966403
+    },
+    {
+      "filename": "chichingon_armory-6.0.0.jar",
+      "url": "files/mods/chichingon_armory-6.0.0.jar",
+      "sha1": "85bc0e49f360ee700618958ebc33a4537144c873",
+      "size": 6569262
+    },
+    {
+      "filename": "fabric-api-0.116.19+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar",
+      "sha1": "4f99f687dd94ef664b6c43f7ad038f1cf861e8cf",
+      "size": 2453994
+    },
+    {
+      "filename": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+      "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+      "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b",
+      "size": 8344584
+    },
+    {
+      "filename": "fancymenu_fabric_3.11.1_MC_1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/5gN8ZkT4/fancymenu_fabric_3.11.1_MC_1.21.1.jar",
+      "sha1": "bc66beb90b27b1093ad231b8f9b09eafd8e6867d",
+      "size": 38544780
+    },
+    {
+      "filename": "ferritecore-7.0.3-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/sOzRw3CG/ferritecore-7.0.3-fabric.jar",
+      "sha1": "a8a6a34fcda177da2828cedef44e0e538cf78aad",
+      "size": 123450
+    },
+    {
+      "filename": "konkrete_fabric_1.9.9_MC_1.21.jar",
+      "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/Qvrc7DuG/konkrete_fabric_1.9.9_MC_1.21.jar",
+      "sha1": "c521e23a8be17a941f4f95a76feba9df5e3de5d0",
+      "size": 786695
+    },
+    {
+      "filename": "lithium-fabric-0.15.4+mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/N08Z8wog/lithium-fabric-0.15.4%2Bmc1.21.1.jar",
+      "sha1": "7d82a004403b7780d4443d8e40361a55cfd0ae63",
+      "size": 797454
+    },
+    {
+      "filename": "melody_fabric_1.0.10_MC_1.21.jar",
+      "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/OqxSeb4n/melody_fabric_1.0.10_MC_1.21.jar",
+      "sha1": "5624eea73f251c70a9489192d326f9b4aab3b13c",
+      "size": 188035
+    },
+    {
+      "filename": "sodium-fabric-0.8.15+mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/P6SEPTir/sodium-fabric-0.8.15%2Bmc1.21.1.jar",
+      "sha1": "b3010f80fdc0d2b152bdf8185a614b55a910a455",
+      "size": 1578370
+    }
+  ],
+  "files": [
+    {
+      "path": "Cobblemon_1.8.4.json",
+      "url": "files/Cobblemon_1.8.4.json",
+      "sha1": "20ceeab8c956a4a0aaf34eb927767f4315a40b04",
+      "size": 57405
+    },
+    {
+      "path": "TLauncherAdditional.json",
+      "url": "files/TLauncherAdditional.json",
+      "sha1": "adc68d6d8db78af0ae61749420d566d078d167c2",
+      "size": 977
+    },
+    {
+      "path": "servers.dat",
+      "url": "files/servers.dat",
+      "sha1": "c6c45bc92992e0edb542406a70e6c23099c0fa14",
+      "size": 141
+    },
+    {
+      "path": "config/cobblemon/main.json",
+      "url": "files/config/cobblemon/main.json",
+      "sha1": "9563a93ccf71b631af02bf2fa8358329254fc3c9",
+      "size": 4127
+    },
+    {
+      "path": "config/fancymenu/customizablemenus.txt",
+      "url": "files/config/fancymenu/customizablemenus.txt",
+      "sha1": "000529b550c5bc5b2359e4725274baa40d0ec175",
+      "size": 54
+    },
+    {
+      "path": "config/fancymenu/options.txt",
+      "url": "files/config/fancymenu/options.txt",
+      "sha1": "a1e7e224b0ae3f9c6d2863564f02e8cdc06f382f",
+      "size": 1168
+    },
+    {
+      "path": "config/fancymenu/assets/btn_dark_hover.png",
+      "url": "files/config/fancymenu/assets/btn_dark_hover.png",
+      "sha1": "ba03bd23fd3b12729df0c575dd98d52a3f3a7ece",
+      "size": 325
+    },
+    {
+      "path": "config/fancymenu/assets/btn_dark_normal.png",
+      "url": "files/config/fancymenu/assets/btn_dark_normal.png",
+      "sha1": "e15594191454200ee2b02ab06921d001f51d73e7",
+      "size": 330
+    },
+    {
+      "path": "config/fancymenu/assets/btn_join_hover.png",
+      "url": "files/config/fancymenu/assets/btn_join_hover.png",
+      "sha1": "be624009e1c92f51581676d0143502ad208e46b0",
+      "size": 355
+    },
+    {
+      "path": "config/fancymenu/assets/btn_join_normal.png",
+      "url": "files/config/fancymenu/assets/btn_join_normal.png",
+      "sha1": "073ac5a35ebd3a4387d25d6f4f8467caa6563ca2",
+      "size": 315
+    },
+    {
+      "path": "config/fancymenu/assets/btn_social_hover.png",
+      "url": "files/config/fancymenu/assets/btn_social_hover.png",
+      "sha1": "e1d9a524a81ed91a64fecd484ff78be32b4609ed",
+      "size": 235
+    },
+    {
+      "path": "config/fancymenu/assets/btn_social_normal.png",
+      "url": "files/config/fancymenu/assets/btn_social_normal.png",
+      "sha1": "5b479ea95b396318724eb46102cd1a653e9c2b5b",
+      "size": 237
+    },
+    {
+      "path": "config/fancymenu/assets/chichingon_bg.jpg",
+      "url": "files/config/fancymenu/assets/chichingon_bg.jpg",
+      "sha1": "708dd5fa26276bea4472b508a5cf6f96b96a20f5",
+      "size": 115275
+    },
+    {
+      "path": "config/fancymenu/assets/chichingon_logo.png",
+      "url": "files/config/fancymenu/assets/chichingon_logo.png",
+      "sha1": "09fc31e8d34ee1685a50c4b6d6fba984ca90526c",
+      "size": 28232
+    },
+    {
+      "path": "config/fancymenu/assets/chichingon_menu_bg.jpg",
+      "url": "files/config/fancymenu/assets/chichingon_menu_bg.jpg",
+      "sha1": "ea8f889f215d6af65f93973a982f61d2b6a00a30",
+      "size": 64632
+    },
+    {
+      "path": "config/fancymenu/assets/icon_16.png",
+      "url": "files/config/fancymenu/assets/icon_16.png",
+      "sha1": "aefb83a38fadf71a6a5f2c32bd5d074567afb029",
+      "size": 913
+    },
+    {
+      "path": "config/fancymenu/assets/icon_32.png",
+      "url": "files/config/fancymenu/assets/icon_32.png",
+      "sha1": "790af152ab70f7709344d0209dd76eeec049adff",
+      "size": 2424
+    },
+    {
+      "path": "config/fancymenu/customization/title_screen_layout.txt",
+      "url": "files/config/fancymenu/customization/title_screen_layout.txt",
+      "sha1": "2b71486b5ab8f5c5fdd54807aa6e15e7a8d65284",
+      "size": 7548
+    }
+  ]
+}
