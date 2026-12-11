@@ -1,14 +1,14 @@
 {
-  "packVersion": "1.8.1",
-  "updatedAt": "2026-12-11T07:58:31Z",
+  "packVersion": "1.8.2",
+  "updatedAt": "2026-12-11T12:04:03Z",
   "profileName": "Cobblemon_1.8.4",
   "mcVersion": "1.21.1",
   "fabricLoader": "0.20.1",
   "serverName": "Cobblemon 1.8.4 Server",
-  "serverIp": "tissues-turismo.tun.ply.gg",
+  "serverIp": "tissues-turismo.tun.ply.gg:32002",
   "cleanUnusedMods": true,
   "news": [
-    "• [v1.8.1] ใหม่! ชุดมังกร 3D 6 ปีก + หางมังกรส่ายได้ + ดาบใหญ่ 3D ครบ 3 เซ็ต!",
+    "• [v1.8.2] ใหม่! ชุดมังกร 3D 6 ปีก + หางมังกรส่ายได้ + ดาบใหญ่ 3D ครบ 3 เซ็ต!",
     "• เขามังกร + เกราะไหล่ + ครีบข้อเท้า + วงเวทมังกรใต้เท้าหมุนวน!",
     "• โปเกม่อนครบ 1,025 ตัว • /gts • /hunt • /balance • /rtp"
   ],
@@ -210,8 +210,8 @@
     {
       "path": "servers.dat",
       "url": "files/servers.dat",
-      "sha1": "c6c45bc92992e0edb542406a70e6c23099c0fa14",
-      "size": 141
+      "sha1": "cec40a795ea9e99952c74df8462c2ff4e609827b",
+      "size": 135
     },
     {
       "path": "config/cobblemon/main.json",
@@ -300,8 +300,8 @@
     {
       "path": "config/fancymenu/customization/title_screen_layout.txt",
       "url": "files/config/fancymenu/customization/title_screen_layout.txt",
-      "sha1": "2b71486b5ab8f5c5fdd54807aa6e15e7a8d65284",
-      "size": 7548
+      "sha1": "dfb1914cf034378519d720f7cdac94a59a22ee1a",
+      "size": 7817
     }
   ]
 }

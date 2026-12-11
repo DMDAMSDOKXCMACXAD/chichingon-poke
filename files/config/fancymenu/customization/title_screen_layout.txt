@@ -68,7 +68,7 @@ element {
 
 element {
   button_element_executable_block_identifier = c1a00001-1111-4000-8000-000000000001
-  [executable_action_instance:c1a00001-1111-4000-8000-000000000002][action_type:joinserver] = tissues-turismo.tun.ply.gg
+  [executable_action_instance:c1a00001-1111-4000-8000-000000000002][action_type:joinserver] = tissues-turismo.tun.ply.gg:32002
   [executable_block:c1a00001-1111-4000-8000-000000000001][type:generic] = [executables:c1a00001-1111-4000-8000-000000000002;]
   backgroundnormal = [source:local]config/fancymenu/assets/btn_join_normal.png
   backgroundhovered = [source:local]config/fancymenu/assets/btn_join_hover.png
