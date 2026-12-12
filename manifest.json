@@ -1,6 +1,6 @@
 {
-  "packVersion": "1.8.2",
-  "updatedAt": "2026-12-11T12:04:03Z",
+  "packVersion": "1.8.3",
+  "updatedAt": "2026-12-12T02:56:49Z",
   "profileName": "Cobblemon_1.8.4",
   "mcVersion": "1.21.1",
   "fabricLoader": "0.20.1",
@@ -8,7 +8,7 @@
   "serverIp": "tissues-turismo.tun.ply.gg:32002",
   "cleanUnusedMods": true,
   "news": [
-    "• [v1.8.2] ใหม่! ชุดมังกร 3D 6 ปีก + หางมังกรส่ายได้ + ดาบใหญ่ 3D ครบ 3 เซ็ต!",
+    "• [v1.8.3] ใหม่! ชุดมังกร 3D 6 ปีก + หางมังกรส่ายได้ + ดาบใหญ่ 3D ครบ 3 เซ็ต!",
     "• เขามังกร + เกราะไหล่ + ครีบข้อเท้า + วงเวทมังกรใต้เท้าหมุนวน!",
     "• โปเกม่อนครบ 1,025 ตัว • /gts • /hunt • /balance • /rtp"
   ],
@@ -68,10 +68,10 @@
       "size": 229645
     },
     {
-      "filename": "chichingon_armory-6.0.0.jar",
-      "url": "files/mods/chichingon_armory-6.0.0.jar",
-      "sha1": "85bc0e49f360ee700618958ebc33a4537144c873",
-      "size": 6569262
+      "filename": "chichingon_armory-7.0.0.jar",
+      "url": "files/mods/chichingon_armory-7.0.0.jar",
+      "sha1": "53b103088353baa4e0af110074542c2f5773a496",
+      "size": 6736070
     },
     {
       "filename": "cloth-config-15.0.140-fabric.jar",
